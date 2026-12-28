@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-28T06:08:05.454793+00:00",
+  "generated_at": "2026-12-28T16:25:09.448710+00:00",
   "ihsg": {
-    "value": 5185.585,
+    "value": 5173.861,
     "previous_close": 5191.499,
-    "change_percent": -0.11
+    "change_percent": -0.34
   },
   "gold_world": {
-    "value": 3618.3,
-    "change_percent": 0.3
+    "value": 3606.7,
+    "change_percent": -0.02
   },
   "gold_antam": {
     "buy": 2690000,
